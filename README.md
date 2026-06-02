@@ -225,10 +225,16 @@ We thank the authors of the following outstanding open-source repositories for t
 
 ## Citation
 ```
-@article{ji2025anglerocl,
-  title={AngleRoCL: Angle-Robust Concept Learning for Physically View-Invariant T2I Adversarial Patches},
-  author={Ji, Wenjun and Fu, Yuxiang and Ying, Luyang and Fan, Deng-Ping and Wang, Yuyi and Cheng, Ming-Ming and Tsang, Ivor and Guo, Qing},
-  journal={arXiv preprint arXiv:2506.09538},
-  year={2025}
+@inproceedings{NEURIPS2025_c42501f6,
+ author = {Ji, Wenjun and Fu, Yuxiang and Ying, Luyang and Fan, Deng-Ping and Wang, Yuyi and Cheng, Ming-Ming and Tsang, Ivor and Guo, Qing},
+ booktitle = {Advances in Neural Information Processing Systems},
+ editor = {D. Belgrave and C. Zhang and H. Lin and R. Pascanu and P. Koniusz and M. Ghassemi and N. Chen},
+ pages = {134943--134963},
+ publisher = {Curran Associates, Inc.},
+ title = {AngleRoCL: Angle-Robust Concept Learning for Physically View-Invariant Adversarial Patches},
+ url = {https://proceedings.neurips.cc/paper_files/paper/2025/file/c42501f67236c0b05224c3be2346f1e3-Paper-Conference.pdf},
+ volume = {38},
+ year = {2025}
 }
+
 ```
